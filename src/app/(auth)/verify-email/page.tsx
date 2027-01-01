@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { MailCheck, ArrowLeft } from "lucide-react";
+export default function VerifyEmail(){return <div className="auth-card verify-card"><div className="verify-icon"><MailCheck size={30}/></div><div className="eyebrow">ONE LAST STEP</div><h1>Check your inbox</h1><p>We've sent a verification link to your email address. Open the message and follow the link to activate your account.</p><div className="notice success-notice">The verification link expires after a limited time. Check your spam folder if you don't see it.</div><Link href="/login" className="back-link"><ArrowLeft size={16}/> Back to sign in</Link></div>}
