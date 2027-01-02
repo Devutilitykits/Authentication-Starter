@@ -4,7 +4,7 @@ A modern, responsive authentication starter built with Next.js App Router, Bette
 
 ## Screenshots
 
-Add your screenshots here, for example:
+Authentication Starter Demo Home:
 
 ![Devutilitykits AUTHENTICATION STARTER](screenshots/Authentication-Starter.png)
 
